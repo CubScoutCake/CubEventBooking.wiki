@@ -15,7 +15,7 @@ The Current Features of the System are:
 * Capacity limiting - only allowing certain numbers of attendees (including or excluding leaders) or teams onto the event
 * Discount Codes - applied to invoices for invoice price reduction
 * Rule based discounts (get 1 leader free for every 6 Cubs)
-* _[Planned]_ Different Event Types - allowing Unspecified Attendee Events
+* [_[Planned]_ Different Event Types - allowing Unspecified Attendee Events](https://github.com/CubScoutCake/CubEventBooking/projects/3)
 
 # Payments
 * Payment Tracking & automated user notification
@@ -31,8 +31,8 @@ The Current Features of the System are:
 * Bulk Invoice & Application Generation & Downloads
 * Notes on Payments, Applications & Invoices (option for visiblity for admin only or all users)
 * Create & Send Notes / Communications to users directly within the application (simple CRM)
-* _[Planned]_ CSV Download for Administrators
+* [_[Planned]_ CSV Download for Administrators](https://github.com/CubScoutCake/CubEventBooking/projects/4)
 
 # Deployment
 * Database Migration Scripts - enabling DB deployment and syncronised version control
-* _[Planned]_ Automated Initial Deployment
+* [_[Planned]_ Automated Initial Deployment](https://github.com/CubScoutCake/CubEventBooking/projects/2)
