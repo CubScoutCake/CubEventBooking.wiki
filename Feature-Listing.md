@@ -4,7 +4,7 @@ The Current Features of the System are:
 * Booking of Young People & Adults onto a Scouting Event by Leaders
 * Login for Leaders - enabling later completion of the application
 * User & Administrative access
-* _[Planned]_ Multiple Section Support
+* [_[Planned]_ Multiple Section Support](https://github.com/CubScoutCake/CubEventBooking/projects/1)
 
 # Booking
 * Leaders can book any number of attendees onto an event - reusing attendees
